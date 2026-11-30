@@ -143,6 +143,10 @@ A **weather app** built on Clean Architecture. It shows current conditions plus 
 
 ## 📊 GitHub Stats
 
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sul1aaa&hide_border=true&background=0F0C29&stroke=302B63&ring=A78BFA&fire=A78BFA&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak"/>
+
 </div>
 
 <br/>
